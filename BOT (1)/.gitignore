@@ -1,0 +1,7 @@
+.env
+node_modules/
+forge-mdk/.gradle/
+forge-mdk/build/
+forge-mdk/tmp/
+.DS_Store
+*.log
